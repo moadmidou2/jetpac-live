@@ -1,0 +1,43 @@
+name: Jetpac scan
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jetpac-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Scan pools
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -ExecutionPolicy Bypass -File .\scan.ps1 -OutDir out
+
+      - name: Commit subscription
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "out/sub.txt")) {
+            Write-Host "scan produced no subscription; previous one kept"
+            exit 0
+          }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/sub.txt out/sub-plain.txt out/result.txt
+          if (git diff --cached --quiet) {
+            Write-Host "no change"
+            exit 0
+          }
+          git commit -m "scan $(Get-Date -Format 'yyyy-MM-dd HH:mm') UTC"
+          git push
