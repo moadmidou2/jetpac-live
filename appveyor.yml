@@ -1,0 +1,25 @@
+version: 1.0.{build}
+image: Visual Studio 2022
+clone_depth: 1
+build: off
+
+environment:
+  OUT_DIR: out
+
+skip_commits:
+  files:
+    - out/*
+    - out/**
+
+install:
+  - ps: $PSVersionTable.PSVersion.ToString()
+
+build_script:
+  - pwsh -NoProfile -ExecutionPolicy Bypass -File .\scan.ps1 -OutDir out
+
+on_success:
+  - pwsh -NoProfile -ExecutionPolicy Bypass -File .\publish.ps1 -OutDir out
+
+artifacts:
+  - path: out\*
+    name: jetpac-out
