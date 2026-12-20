@@ -7,7 +7,13 @@ line, and republished as a Shadowrocket subscription.
 ## Subscription URL
 
 ```
-https://raw.githubusercontent.com/<owner>/jetpac-live/main/out/sub.txt
+https://raw.githubusercontent.com/moadmidou2/jetpac-live/main/out/sub.txt
+```
+
+Fallback CDN mirror (same file, refreshes within minutes):
+
+```
+https://cdn.jsdelivr.net/gh/moadmidou2/jetpac-live@main/out/sub.txt
 ```
 
 Add it in Shadowrocket: tap `+` -> `Subscribe` -> paste the URL -> Save.
@@ -17,10 +23,12 @@ caps downlink at roughly 460 Kbps).
 
 ## How it works
 
-- `.github/workflows/scan.yml` runs `scan.ps1 -OutDir out` on a Windows
-  runner every 6 hours (cron `23 */6 * * *` UTC) and on manual
-  `workflow_dispatch`, then commits `out/sub.txt`, `out/sub-plain.txt` and
-  `out/result.txt` back to `main`.
+- `appveyor.yml` runs `scan.ps1 -OutDir out` on an AppVeyor Windows worker
+  every 6 hours (cron `23 */6 * * *` UTC), then `publish.ps1` commits
+  `out/sub.txt`, `out/sub-plain.txt` and `out/result.txt` back to `main`
+  through the GitHub API (`GH_TOKEN` project secret).
+- `.github/workflows/scan.yml` is the same flow for GitHub Actions and is
+  kept as a spare; it is currently blocked by a billing lock on the account.
 - `sub.txt` is the base64-encoded list of nodes that passed the live 204
   check from the runner (accurate-tested qualifiers first, then all other
   alive Hysteria2 nodes), up to 80 nodes, each with the SNI rewritten to
