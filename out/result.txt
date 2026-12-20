@@ -1,0 +1,31 @@
+Jetpac daily scan - 2026-12-20 14:25
+==================================================================
+
+sources    : 28 of 28 usable
+candidates : 333 hysteria2 / 581 trojan / 271 vless
+resolved   : 1115
+tcp reach  : 268 of 795
+tls + sni  : 53 answered
+probed     : 53 closest tcp nodes
+passed 204 : 65
+shortlist  : 14
+qualified  : 6  (>= 15 Mbps, <= 300 ms)
+ranking    : score = Mbps - 0.15 x latency
+
+------------------------------------------------------------------
+Jetpac-Hy-Amsterdam-2012  promo.betust.net:443  The Netherlands/Amsterdam
+  80.7 Mbps  latency 100 ms  rtt 0 ms  score 65.8  (hy)
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2012
+C:\Users\MR\Videos\Jetpac-Hy-Amsterdam-2012.png
+
+Jetpac-Hy-Paris-2012  13.36.234.11:443  France/Paris
+  80.1 Mbps  latency 100 ms  rtt 0 ms  score 65.1  (hy)
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Paris-2012
+C:\Users\MR\Videos\Jetpac-Hy-Paris-2012.png
+
+Jetpac-Hy-Amsterdam-2012-2  171.22.183.158:42848  Netherlands/Amsterdam
+  79.4 Mbps  latency 112 ms  rtt 0 ms  score 62.6  (hy)
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2012-2
+C:\Users\MR\Videos\Jetpac-Hy-Amsterdam-2012-2.png
+
+The eSIM polices downlink to roughly 460 Kbps regardless of server.
