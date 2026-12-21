@@ -23,10 +23,15 @@ caps downlink at roughly 460 Kbps).
 
 ## How it works
 
-- `appveyor.yml` runs `scan.ps1 -OutDir out` on an AppVeyor Windows worker
-  every 6 hours (cron `23 */6 * * *` UTC), then `publish.ps1` commits
-  `out/sub.txt`, `out/sub-plain.txt` and `out/result.txt` back to `main`
-  through the GitHub API (`GH_TOKEN` project secret).
+- A free cron-job.org job (id 9129741) calls the AppVeyor API every 6 hours
+  at 00:23, 06:23, 12:23 and 18:23 UTC to start branch `main`.
+- AppVeyor runs `appveyor.yml` on a Visual Studio 2022 Windows worker:
+  `scan.ps1 -OutDir out` scans the 28 public sources, tests Hysteria2 nodes
+  through `maps.google.com`, then `publish.ps1` commits `out/sub.txt`,
+  `out/sub-plain.txt` and `out/result.txt` back to `main` through the GitHub
+  API using the encrypted `GH_TOKEN` project secret.
+- AppVeyor's native scheduled builds are disabled for free accounts by
+  default; cron-job.org is the external trigger that works around that.
 - `.github/workflows/scan.yml` is the same flow for GitHub Actions and is
   kept as a spare; it is currently blocked by a billing lock on the account.
 - `sub.txt` is the base64-encoded list of nodes that passed the live 204
