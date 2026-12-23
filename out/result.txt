@@ -1,89 +1,98 @@
-Jetpac cloud scan - 2026-12-23 06:26 UTC
+Jetpac cloud scan - 2026-12-23 12:27 UTC
 ==================================================================
 
 sources    : 28 of 28 usable
-candidates : 232 hysteria2 / 562 trojan / 267 vless
-resolved   : 992
-tcp reach  : 254 of 774
-tls + sni  : 58 answered
-probed     : 276 nodes
-passed 204 : 78
+candidates : 252 hysteria2 / 584 trojan / 269 vless
+resolved   : 1037
+tcp reach  : 279 of 799
+tls + sni  : 63 answered
+probed     : 301 nodes
+passed 204 : 79
 shortlist  : 14
-qualified  : 4  (>= 15 Mbps, <= 300 ms)
+qualified  : 7  (>= 15 Mbps, <= 300 ms)
 ranking    : score = Mbps - 0.15 x latency
-subscribed : 58 nodes (top 4 accurate-tested, then alive)
+subscribed : 62 nodes (top 7 accurate-tested, then alive)
 
 ------------------------------------------------------------------
 
+Jetpac-Hy-Columbus-2312  [tested]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Columbus-2312
+  246 Mbps  latency 80 ms  UnitedStates/Columbus
+
 Jetpac-Hy-Phoenix-2312  [tested]  hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Phoenix-2312
-  181.2 Mbps  latency 118 ms  UnitedStates/Phoenix
+  189.2 Mbps  latency 115 ms  UnitedStates/Phoenix
+
+Jetpac-Hy-Amsterdam-2312  [tested]  hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?allow_insecure=1&path=%2F&sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312
+  122.6 Mbps  latency 202 ms  TheNetherlands/Amsterdam
+
+Jetpac-Hy-SanJose-2312  [tested]  hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=maps.google.com&insecure=1#Jetpac-Hy-SanJose-2312
+  90.1 Mbps  latency 235 ms  UnitedStates/SanJose
 
 Jetpac-Hy-Phoenix-2312-2  [tested]  hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Phoenix-2312-2
-  53.3 Mbps  latency 109 ms  UnitedStates/Phoenix
+  52.5 Mbps  latency 108 ms  UnitedStates/Phoenix
 
-Jetpac-Hy-Phoenix-2312-3  [tested]  hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Phoenix-2312-3
-  53.1 Mbps  latency 108 ms  UnitedStates/Phoenix
+Jetpac-Hy-Phoenix-2312-3  [tested]  hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Phoenix-2312-3
+  52.5 Mbps  latency 108 ms  UnitedStates/Phoenix
 
-Jetpac-Hy-Phoenix-2312-4  [tested]  hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Phoenix-2312-4
-  50.3 Mbps  latency 107 ms  UnitedStates/Phoenix
-
-Jetpac-Hy-HongKong-2312  [alive]  hysteria2://c877423b-e4de-4dfc-a256-58fb77d3e0bf@103.73.67.112:8402/?sni=maps.google.com&insecure=1#Jetpac-Hy-HongKong-2312
-
-Jetpac-Hy-ChiyodaCity-2312  [alive]  hysteria2://YAzkouyV0NDkUEt0sZL0qQ@107.149.185.105:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-ChiyodaCity-2312
+Jetpac-Hy-Phoenix-2312-4  [tested]  hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Phoenix-2312-4
+  52.4 Mbps  latency 113 ms  UnitedStates/Phoenix
 
 Jetpac-Hy-Taipei-2312  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Taipei-2312
 
-Jetpac-Hy-Dubai-2312  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312
+Jetpac-Hy-Dubai-2312  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312
 
-Jetpac-Hy-Dubai-2312-2  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-2
+Jetpac-Hy-Dubai-2312-2  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-2
 
-Jetpac-Hy-Dubai-2312-3  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-3
+Jetpac-Hy-Dubai-2312-3  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-3
 
-Jetpac-Hy-Dubai-2312-4  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-4
+Jetpac-Hy-Dubai-2312-4  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-4
 
 Jetpac-Hy-Dubai-2312-5  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-5
 
+Jetpac-Hy-ChiyodaCity-2312  [alive]  hysteria2://YAzkouyV0NDkUEt0sZL0qQ@107.149.185.105:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-ChiyodaCity-2312
+
 Jetpac-Hy-Dubai-2312-6  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-6
 
-Jetpac-Hy-Dubai-2312-7  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-7
+Jetpac-Hy-Dubai-2312-7  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-7
 
-Jetpac-Hy-Dubai-2312-8  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-8
+Jetpac-Hy-Dubai-2312-8  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-8
 
 Jetpac-Hy-Dubai-2312-9  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.80:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-9
 
 Jetpac-Hy-Dubai-2312-10  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-10
 
-Jetpac-Hy-Paris-2312  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Paris-2312
-
 Jetpac-Hy-Osaka-2312  [alive]  hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Osaka-2312
 
-Jetpac-Hy-Jerusalem-2312  [alive]  hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Jerusalem-2312
+Jetpac-Hy-Paris-2312  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Paris-2312
+
+Jetpac-Hy-Amsterdam-2312-2  [alive]  hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312-2
+
+Jetpac-Hy-Ashburn-2312  [alive]  hysteria2://fa7b6d8d-ace2-4721-ada4-520dec6d21b4@132.145.137.155:51000/?sni=maps.google.com&insecure=1#Jetpac-Hy-Ashburn-2312
 
 Jetpac-Hy-Seoul-2312  [alive]  hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Seoul-2312
 
+Jetpac-Hy-Singapore-2312  [alive]  hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Singapore-2312
+
 Jetpac-Hy-Zurich-2312  [alive]  hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Zurich-2312
 
-Jetpac-Hy-Amsterdam-2312  [alive]  hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312
-
-Jetpac-Hy-Singapore-2312  [alive]  hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Singapore-2312
+Jetpac-Hy-Amsterdam-2312-3  [alive]  hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312-3
 
 Jetpac-Hy-Chuncheon-2312  [alive]  hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Chuncheon-2312
 
-Jetpac-Hy-Amsterdam-2312-2  [alive]  hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312-2
+Jetpac-Hy-Taipei-2312-2  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Taipei-2312-2
+
+Jetpac-Hy-Amsterdam-2312-4  [alive]  hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312-4
 
 Jetpac-Hy-Singapore-2312-2  [alive]  hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435/?sni=maps.google.com&insecure=1#Jetpac-Hy-Singapore-2312-2
 
-Jetpac-Hy-Taipei-2312-2  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Taipei-2312-2
-
 Jetpac-Hy-LosAngeles-2312  [alive]  hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-LosAngeles-2312
+
+Jetpac-Hy-Tokyo-2312  [alive]  hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Tokyo-2312
 
 Jetpac-Hy-Bucharest-2312  [alive]  hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Bucharest-2312
 
-Jetpac-Hy-HongKong-2312-2  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-HongKong-2312-2
-
 Jetpac-Hy-Chuncheon-2312-2  [alive]  hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-Chuncheon-2312-2
 
-Jetpac-Hy-SanJose-2312  [alive]  hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=maps.google.com&insecure=1#Jetpac-Hy-SanJose-2312
+Jetpac-Hy-HongKong-2312  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-HongKong-2312
 
 Jetpac-Hy-FoTan-2312  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-FoTan-2312
 
@@ -91,37 +100,39 @@ Jetpac-Hy-FoTan-2312-2  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.22
 
 Jetpac-Hy-FoTan-2312-3  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-FoTan-2312-3
 
-Jetpac-Hy-Columbus-2312  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Columbus-2312
-
-Jetpac-Hy-HongKong-2312-3  [alive]  hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-HongKong-2312-3
-
 Jetpac-Hy-Eygelshoven-2312  [alive]  hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447/?sni=maps.google.com&insecure=1#Jetpac-Hy-Eygelshoven-2312
 
-Jetpac-Hy-Helsinki-2312  [alive]  hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@31.76.19.245:24446/?sni=maps.google.com&insecure=1#Jetpac-Hy-Helsinki-2312
+Jetpac-Hy-Warsaw-2312  [alive]  hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@201.58.189.174:25013/?sni=maps.google.com&insecure=1#Jetpac-Hy-Warsaw-2312
+
+Jetpac-Hy-HongKong-2312-2  [alive]  hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160/?sni=maps.google.com&insecure=1#Jetpac-Hy-HongKong-2312-2
 
 Jetpac-Hy-Nuremberg-2312  [alive]  hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?sni=maps.google.com&insecure=1#Jetpac-Hy-Nuremberg-2312
 
-Jetpac-Hy-Minkler-2312  [alive]  hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443/?path=/&allow_insecure=1&sni=maps.google.com&insecure=1#Jetpac-Hy-Minkler-2312
+Jetpac-Hy-Minkler-2312  [alive]  hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Minkler-2312
 
-Jetpac-Hy-Amsterdam-2312-3  [alive]  hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312-3
+Jetpac-Hy-Stockholm-2312  [alive]  hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&sni=maps.google.com&insecure=1#Jetpac-Hy-Stockholm-2312
 
-Jetpac-Hy-Stockholm-2312  [alive]  hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Stockholm-2312
+Jetpac-Hy-Amsterdam-2312-5  [alive]  hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Amsterdam-2312-5
 
 Jetpac-Hy-Haarlem-2312  [alive]  hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?obfs=salamander&obfs-password=HysteriaHowdy&sni=maps.google.com&insecure=1#Jetpac-Hy-Haarlem-2312
+
+Jetpac-Hy-Singapore-2312-3  [alive]  hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Singapore-2312-3
 
 Jetpac-Hy-Seattle-2312  [alive]  hysteria2://gf1%3Agfhysteria2024@66.94.121.46:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Seattle-2312
 
 Jetpac-Hy-Paris-2312-2  [alive]  hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111/?sni=maps.google.com&insecure=1#Jetpac-Hy-Paris-2312-2
 
-Jetpac-Hy-Singapore-2312-3  [alive]  hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Singapore-2312-3
-
-Jetpac-Hy-Tokyo-2312  [alive]  hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888/?sni=maps.google.com&insecure=1#Jetpac-Hy-Tokyo-2312
-
 Jetpac-Hy-Tokyo-2312-2  [alive]  hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Tokyo-2312-2
 
-Jetpac-Hy-Warsaw-2312  [alive]  hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848/?sni=maps.google.com&insecure=1#Jetpac-Hy-Warsaw-2312
+Jetpac-Hy-Tokyo-2312-3  [alive]  hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888/?sni=maps.google.com&insecure=1#Jetpac-Hy-Tokyo-2312-3
 
-Jetpac-Hy-Helsinki-2312-2  [alive]  hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Helsinki-2312-2
+Jetpac-Hy-Warsaw-2312-2  [alive]  hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848/?path=/&allow_insecure=1&sni=maps.google.com&insecure=1#Jetpac-Hy-Warsaw-2312-2
+
+Jetpac-Hy-Helsinki-2312  [alive]  hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Helsinki-2312
+
+Jetpac-Hy-Tallinn-2312  [alive]  hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005/?sni=maps.google.com&insecure=1#Jetpac-Hy-Tallinn-2312
+
+Jetpac-Hy-Prague-2312  [alive]  hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002/?sni=maps.google.com&insecure=1#Jetpac-Hy-Prague-2312
 
 Jetpac-Hy-Haarlem-2312-2  [alive]  hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443/?obfs=salamander&obfs-password=HysteriaHowdy&sni=maps.google.com&insecure=1#Jetpac-Hy-Haarlem-2312-2
 
@@ -129,11 +140,11 @@ Jetpac-Hy-Stockholm-2312-2  [alive]  hysteria2://d4ca9415f0eac7897472e1e5b86d2e9
 
 Jetpac-Hy-Dubai-2312-11  [alive]  hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337/?sni=maps.google.com&insecure=1#Jetpac-Hy-Dubai-2312-11
 
-Jetpac-Hy-FoTan-2312-4  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-FoTan-2312-4
-
 Jetpac-Hy-Taipei-2312-3  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-Taipei-2312-3
 
 Jetpac-Hy-Singapore-2312-4  [alive]  hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#Jetpac-Hy-Singapore-2312-4
+
+Jetpac-Hy-FoTan-2312-4  [alive]  hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443/?sni=maps.google.com&insecure=1#Jetpac-Hy-FoTan-2312-4
 
 The eSIM polices downlink to roughly 460 Kbps regardless of server.
 On the phone, ping-test the subscription nodes and use the lowest ms.
